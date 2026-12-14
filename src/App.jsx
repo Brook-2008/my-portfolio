@@ -7,7 +7,7 @@ import Resume from './pages/Resume'
 
 function App() {
   return (
-    <HashRouter>
+    <HashRouter basename="my-portfolio/">
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
